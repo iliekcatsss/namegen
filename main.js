@@ -81,6 +81,8 @@ document.addEventListener('DOMContentLoaded', () => {
             `hice esta cosa porque no tengo creatividad`,
             `hotel`,
             `Claude > ChatGPT`,
+            `el 67 no da risa`,
+            `Squirtle es el mejor inicial de Kanto`,
         ]
 
         const choice = facts[Math.floor(Math.random() * facts.length)]

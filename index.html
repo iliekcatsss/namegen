@@ -1,58 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Madafaka</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Namegen</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <div class="content">
-        <h1>Madafaka</h1>
-        <h2>Generador de nombres</h2>
-        <p>Los nombres y apellidos fueron <label style="text-decoration: line-through;">robados</label> tomados de <a href="https://roblox-arcane-odyssey.fandom.com/wiki/Names">Arcane Odyssey</a></p>
+      <h1>Namegen</h1>
+      <h2>Generador de nombres</h2>
+      <p>
+        Los nombres y apellidos fueron
+        <label style="text-decoration: line-through">robados</label> tomados de
+        <a href="https://roblox-arcane-odyssey.fandom.com/wiki/Names"
+          >Arcane Odyssey</a
+        >
+      </p>
+      <a href="https://github.com/iliekcatsss/namegen" target="_blank">Ver código fuente</a>
 
-        <button id="generar">Generar</button>
-        <div class="resultados-wrapper">
-            <div id="nombre" class="resultados"></div>
-            <div id="apellido" class="resultados"></div>
-            <button id="copiar" style="display: none; margin: 0;">Copiar</button>
-        </div>
-        <div class="resultados-wrapper">
-            <button id="randomNombre" style="display: none;">Aleatorizar</button>
-            <button id="randomApellido" style="display: none;">Aleatorizar</button>
-        </div>
-        
-        <br>
-        <div class="collapsible">
-            <label>¿Prefieres hacerlo manual?</label>
-            <button class="collapsible-btn">Ver lista completa</button>
-            <div class="collapsible-content">
-                <div class="todo">
-                    <div class="col">
-                        <input class="searchbar" placeholder="Buscar...">
-                        <div id="nombres"></div>
-                    </div>
-                    <div class="col">
-                        <input class="searchbar" placeholder="Buscar...">
-                        <div id="apellidos"></div>
-                    </div>
-                </div>
+      <button id="generar">Generar</button>
+      <div class="resultados-wrapper">
+        <div id="nombre" class="resultados"></div>
+        <div id="apellido" class="resultados"></div>
+        <button id="copiar" style="display: none; margin: 0">Copiar</button>
+      </div>
+      <div class="resultados-wrapper">
+        <button id="randomNombre" style="display: none">Aleatorizar</button>
+        <button id="randomApellido" style="display: none">Aleatorizar</button>
+      </div>
+
+      <hr />
+      <button id="historial">Ver historial</button>
+      <div id="historial-contenido" style="display: none">
+        <h3>Historial de nombres generados</h3>
+        <button id="limpiar">Limpiar historial</button>
+        <ul id="historial-list"></ul>
+      </div>
+
+      <hr />
+      <div class="collapsible">
+        <label>¿Prefieres hacerlo manual?</label>
+        <button class="collapsible-btn">Ver lista completa</button>
+        <div class="collapsible-content">
+          <div class="todo">
+            <div class="col">
+              <input class="searchbar" placeholder="Buscar..." />
+              <div id="nombres"></div>
             </div>
+            <div class="col">
+              <input class="searchbar" placeholder="Buscar..." />
+              <div id="apellidos"></div>
+            </div>
+          </div>
         </div>
-        
-        <p id="lol">lol</p>
-        <div style="text-align: center; font-family: Arial, sans-serif; bottom: 2%; position: absolute;">
-            <h2>Visita también</h2>
-            <h1 style="margin: 0;">
-                <a href="https://rostmy.vercel.app" style="text-decoration: none; color: #000000;" target="_blank">
-                    <img src="https://rostmy.vercel.app/favicon.ico" height="40" width="40" alt="" style="vertical-align: middle; border: 0;">
-                <span style="vertical-align: middle; margin-left: 8px;">Rostmy</span>
-                </a>
-            </h1>
-        </div>
+      </div>
+
+      <p id="lol">lol</p>
     </div>
-        
+
     <script src="main.js" type="module"></script>
-</body>
+  </body>
 </html>

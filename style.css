@@ -96,6 +96,10 @@ button {
     gap: 4px;
 }
 
+#apellidos li, #nombres li {
+    cursor: pointer;
+}
+
 /* scroll */
 ::-webkit-scrollbar {
     width: auto;
